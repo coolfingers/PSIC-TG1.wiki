@@ -25,8 +25,11 @@ Capacidades do CrashOverride
 O CrashOverride é um malware que, até ao momento, foi usado para desligar uma rede elétrica. Esta ação é levada a cabo "desligando" a rede através do 
 acionamento dos sistemas de controlo remoto. A resolução deste problema passou pela deslocação de equipas às sub-estações afetadas e ligá-las 
 manualmente, sobrepondo-se este comando à instrução anterior executada remotamente. No entanto, da análise posterior ao malware, foi identificada a
-possibilidade ataque a um equipamento (Siemens), cuja função é detetar a sobrecarga das linhas elétricas e desligá-las para impedir que isso aconteça.
-Este malware tem aparentemente a capacidade de explorar uma vulnerabilidade existente neste sistema de proteção o que, significa que 
+possibilidade ataque a um equipamento (Siemens), cuja função é detetar a sobrecarga das linhas elétricas e desligá-las para proteger a rede.
+Este malware tem aparentemente a capacidade de explorar uma vulnerabilidade existente neste sistema de proteção, o que na prática significa que a rede 
+ou parte dos seus componentes podem mesmo ser danificados por sobrecarga. A danificação de equipamentos pode destruir os transformadores que compõem 
+ability rede elétrica central.
+
 
 
 
